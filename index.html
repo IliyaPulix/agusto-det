@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Augusto Car Detailing, Melbourne</title>
+<meta name="description" content="Car detailing in Melbourne. Full washes, machine polishing and ceramic coating by Augusto Car Detailing.">
+<meta name="theme-color" content="#0a0b0c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Augusto Car Detailing, Melbourne">
+<meta property="og:description" content="Full washes, machine polishing and ceramic coating in Melbourne.">
+<link rel="preload" href="fonts/mona-sans-200-900-normal-latin-ab721e50.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css?v=4">
+<link rel="stylesheet" href="style.css?v=24">
+<script src="settings.js"></script>
+<script src="brands.js"></script>
+<script>
+document.documentElement.classList.add('js');
+// The opening line plays when someone arrives at the start. main.js ends it; the timer is only there in case main.js never loads.
+if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('opening');
+  setTimeout(() => document.documentElement.classList.remove('opening'), 8000);
+}
+</script>
+</head>
+<body>
+<a class="skip glass" href="#book">Skip to booking</a>
+
+<!-- The opening moment: one line in the dark, then the garage lights come on. -->
+<div class="intro-dark">
+  <p aria-hidden="true"><span style="--i:0">Remember</span> <span style="--i:1">the</span> <span style="--i:2">day</span><br><span style="--i:3">you</span> <span style="--i:4">drove</span> <span style="--i:5">it</span> <span style="--i:6">home?</span></p>
+  <button type="button">Skip</button>
+</div>
+
+<div id="film" aria-hidden="true"><i class="shade"></i><i class="veil"></i></div>
+<div class="cue glass" aria-hidden="true">
+  <svg class="ring" viewBox="0 0 36 36"><circle class="ring-track" cx="18" cy="18" r="15"/><circle class="ring-fill" cx="18" cy="18" r="15" pathLength="100"/><path class="chev" d="m13.5 16 4.5 4.5 4.5-4.5"/></svg>
+  <span class="cue-t"><span class="for-mouse">Scroll</span><span class="for-touch">Swipe up</span></span>
+</div>
+<button class="tilt glass" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="2.5" width="8" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 7.5c-1 1.6-1 3.4 0 5M17.5 7.5c1 1.6 1 3.4 0 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Tilt to look around</button>
+
+<header>
+  <a class="brand glass" href="#start" aria-label="Augusto Car Detailing, start">
+    <span class="w">Augusto</span>
+  </a>
+  <div class="header-actions">
+    <a class="call glass" data-phone hidden></a>
+  </div>
+</header>
+
+<main>
+  <section id="start" class="glass" aria-labelledby="h-start">
+    <h1 id="h-start" tabindex="-1">Bring it in like&nbsp;this.</h1>
+    <p>Augusto Car Detailing brings tired, filthy paint back to a deep shine, here in Melbourne.</p>
+  </section>
+
+  <section id="wash" class="glass" aria-labelledby="h-wash">
+    <h2 id="h-wash" tabindex="-1">First, the mud comes&nbsp;off.</h2>
+    <p>Loose grit is what scratches paint, so we lift it away before a mitt ever touches the car. Then it gets a careful hand wash, wheels and arches included.</p>
+  </section>
+
+  <section id="polish" class="glass" aria-labelledby="h-polish">
+    <h2 id="h-polish" tabindex="-1">Then we polish out the&nbsp;swirls.</h2>
+    <p>Those fine circles are tiny scratches, mostly from careless washing. Machine polishing levels them, so reflections come back sharp.</p>
+  </section>
+
+  <section id="coating" class="glass" aria-labelledby="h-coating">
+    <h2 id="h-coating" tabindex="-1">Next, we seal in the&nbsp;shine.</h2>
+    <p>A ceramic coating bonds to the paint. Water beads up and rolls away, and dirt has a harder time holding on between washes.</p>
+  </section>
+
+  <section id="gallery" class="side glass" aria-labelledby="h-gallery" hidden>
+    <h2 id="h-gallery" tabindex="-1">Before and&nbsp;after.</h2>
+    <div class="compare">
+      <img class="after" alt="">
+      <img class="before" alt="">
+      <span class="tag tag-b">Before</span><span class="tag tag-a">After</span>
+      <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
+      <i aria-hidden="true"></i>
+    </div>
+    <div class="compare-foot">
+      <p class="caption" aria-live="polite"></p>
+      <div class="steps" hidden><button class="glass" type="button" data-step="-1" aria-label="Previous car">&larr;</button><button class="glass" type="button" data-step="1" aria-label="Next car">&rarr;</button></div>
+    </div>
+  </section>
+
+  <section id="services" class="side glass" aria-labelledby="h-services">
+    <h2 id="h-services" tabindex="-1">Pick what your car&nbsp;needs.</h2>
+    <ul class="services">
+      <li><a href="#book" data-service="Wash"><b>Wash</b><span>The full clean, outside and in</span><em>Book it</em></a></li>
+      <li><a href="#book" data-service="Polish"><b>Polish</b><span>Swirls and fine scratches machined out</span><em>Book it</em></a></li>
+      <li><a href="#book" data-service="Ceramic"><b>Ceramic</b><span>A hard, glossy coating that sheds water and dirt</span><em>Book it</em></a></li>
+    </ul>
+  </section>
+
+</main>
+
+<nav aria-label="Sections">
+  <button class="menu-btn glass" type="button" aria-expanded="false" aria-controls="sections"><span class="now">Start</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <div class="pill glass" id="sections">
+    <i class="ind" aria-hidden="true"></i>
+    <ol>
+      <li><a href="#start">Start</a></li>
+      <li><a href="#wash">Wash</a></li>
+      <li><a href="#polish">Polish</a></li>
+      <li><a href="#coating">Coating</a></li>
+      <li hidden><a href="#gallery">Gallery</a></li>
+      <li><a href="#services">Services</a></li>
+    </ol>
+  </div>
+</nav>
+
+<a class="btn cta" href="#book" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 8.5h14M7 2.75v3.5M13 2.75v3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Book a quote</a>
+
+<dialog id="book" class="studio" aria-labelledby="studio-title" data-step="0">
+  <h2 id="studio-title" class="sr">Book a quote</h2>
+  <div class="bigtype" aria-hidden="true"></div>
+  <canvas class="stage" aria-hidden="true"></canvas>
+  <p class="studio-load" aria-live="polite">Loading the showroom</p>
+
+  <form id="quote" novalidate>
+    <div class="b-top">
+      <p class="b-step" aria-hidden="true"><b>Car</b><span>1 of 5</span></p>
+      <div class="b-nav" role="group" aria-label="Booking steps">
+        <i class="thumb" aria-hidden="true"></i>
+        <button type="button" data-go="0" aria-current="step">Car</button>
+        <button type="button" data-go="1">Service</button>
+        <button type="button" data-go="2">Condition</button>
+        <button type="button" data-go="3">Date</button>
+        <button type="button" data-go="4">Details</button>
+      </div>
+      <button class="close" type="button" aria-label="Close"><span>Close</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+
+    <!-- Top left: the choices so far. booking.js fills these in. -->
+    <div class="sum">
+      <p class="l" data-l="car">Hatch or sedan</p>
+      <div class="intro"><p class="line"></p><p class="small"></p></div>
+      <p class="l" data-l="service"></p>
+      <p class="l" data-l="condition"></p>
+      <p class="l" data-l="date"></p>
+    </div>
+
+    <div class="types seg" role="radiogroup" aria-label="Your type of car" data-panel="0">
+      <i class="thumb" aria-hidden="true"></i>
+      <label><input type="radio" name="vehicle" value="Hatch or sedan" checked><span>Hatch or sedan</span></label>
+      <label><input type="radio" name="vehicle" value="SUV"><span>SUV</span></label>
+      <label><input type="radio" name="vehicle" value="Ute or van"><span>Ute or van</span></label>
+    </div>
+
+    <section class="panel" data-panel="1" aria-labelledby="q-service">
+      <h3 id="q-service" tabindex="-1">What does it need?</h3>
+      <div class="cards" role="radiogroup" aria-labelledby="q-service">
+        <label class="card"><input type="radio" name="service" value="Wash" checked><i class="fill" aria-hidden="true"></i><img src="media/steps/wash.webp" alt="" width="880" height="495"><span><b>Wash</b><small>The full clean, outside and in.</small></span><em hidden></em></label>
+        <label class="card"><input type="radio" name="service" value="Polish"><i class="fill" aria-hidden="true"></i><img src="media/steps/polish.webp" alt="" width="880" height="495"><span><b>Polish</b><small>Machine polishing to take out swirls and fine scratches.</small></span><em hidden></em></label>
+        <label class="card"><input type="radio" name="service" value="Ceramic"><i class="fill" aria-hidden="true"></i><img src="media/steps/ceramic.webp" alt="" width="880" height="495"><span><b>Ceramic</b><small>A hard, glossy coating that helps water and dirt slide off.</small></span><em hidden></em></label>
+      </div>
+      <!-- What each service includes. -->
+      <div class="incl" aria-live="polite">
+        <ul data-for="Wash"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Hand wash and dry</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Wheels, arches and tyres</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Interior vacuum and wipe down</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Glass inside and out</li></ul>
+        <ul data-for="Polish"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Hand wash and paint prep</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Machine polish, panel by panel</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Swirls and light scratches reduced</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Wheels, trim and glass finished</li></ul>
+        <ul data-for="Ceramic"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Hand wash and paint prep</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Light polish before coating</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>Ceramic coating on the paint</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 10.5 4 4 9-9" pathLength="1"/></svg>How to look after it, explained</li></ul>
+      </div>
+    </section>
+
+    <section class="panel" data-panel="2" aria-labelledby="q-dirt">
+      <h3 id="q-dirt" tabindex="-1">How dirty is it?</h3>
+      <div class="dirt">
+        <p class="dirt-now"><b></b><small></small></p>
+        <input type="range" id="f-dirt" min="0" max="3" step="0.01" value="1.1" aria-labelledby="q-dirt">
+        <div class="ticks" aria-hidden="true"><span>Dusty</span><span>Dirty</span><span>Muddy</span><span>Filthy</span></div>
+      </div>
+      <h4 id="q-extra">Anything extra?</h4>
+      <div class="chips" role="group" aria-labelledby="q-extra">
+        <label class="chip"><input type="checkbox" name="extras" value="Pet hair removal"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="v" d="M10 3.5v13"/><path class="h" d="M3.5 10h13"/></svg><span>Pet hair removal</span></label>
+        <label class="chip"><input type="checkbox" name="extras" value="Engine bay clean"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="v" d="M10 3.5v13"/><path class="h" d="M3.5 10h13"/></svg><span>Engine bay clean</span></label>
+        <label class="chip"><input type="checkbox" name="extras" value="Headlight restoration"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="v" d="M10 3.5v13"/><path class="h" d="M3.5 10h13"/></svg><span>Headlight restoration</span></label>
+        <label class="chip"><input type="checkbox" name="extras" value="Seat and carpet shampoo"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="v" d="M10 3.5v13"/><path class="h" d="M3.5 10h13"/></svg><span>Seat and carpet shampoo</span></label>
+        <label class="chip"><input type="checkbox" name="extras" value="Odour treatment"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="v" d="M10 3.5v13"/><path class="h" d="M3.5 10h13"/></svg><span>Odour treatment</span></label>
+      </div>
+    </section>
+
+    <section class="panel" data-panel="3" aria-labelledby="q-date">
+      <h3 id="q-date" tabindex="-1">When suits you?</h3>
+      <p class="months"></p>
+      <div class="cal" role="radiogroup" aria-labelledby="q-date"></div>
+      <div class="times seg" role="radiogroup" aria-label="Time of day">
+        <i class="thumb" aria-hidden="true"></i>
+        <label><input type="radio" name="time" value="Morning" checked><span>Morning</span></label>
+        <label><input type="radio" name="time" value="Midday"><span>Midday</span></label>
+        <label><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+      </div>
+    </section>
+
+    <section class="panel" data-panel="4" aria-labelledby="q-who">
+      <h3 id="q-who" tabindex="-1">Who’s bringing it in?</h3>
+      <div class="fields">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><small id="e-name" class="error"></small></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="e-phone"><small id="e-phone" class="error"></small></div>
+        <div class="field wide"><label for="f-car">Make and model (optional)</label><input id="f-car" name="car"></div>
+        <div class="field wide"><label for="f-notes">Anything we should know? (optional)</label><textarea id="f-notes" name="notes" rows="3"></textarea></div>
+      </div>
+      <p class="status" role="status"></p>
+    </section>
+
+    <section class="panel done" data-panel="5" aria-labelledby="q-done">
+      <h3 id="q-done" tabindex="-1">Thanks.</h3>
+      <p class="done-text"></p>
+      <dl></dl>
+      <p class="done-note" hidden></p>
+      <p class="contact" hidden></p>
+    </section>
+
+    <div class="b-foot">
+      <button class="back" type="button">Back</button>
+      <button class="next" type="submit"><span>Choose this one</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15.5M13 5.5l6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </form>
+
+  <div class="drag" aria-hidden="true">Drag</div>
+  <p class="credit">3D cars by <a href="https://vinish.dev/free-3d-models/" target="_blank" rel="noopener">vinish.dev</a> and <a href="https://sketchfab.com/3d-models/ford-ranger-raptor-fffd6f07668a467095718c5e062348e2" target="_blank" rel="noopener">haraldina</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, modified</p>
+</dialog>
+
+<script src="booking.js?v=9"></script>
+<script src="main.js?v=27"></script>
+</body>
+</html>
